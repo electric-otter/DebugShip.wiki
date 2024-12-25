@@ -1,3 +1,4 @@
+# Commands
  s, stepInto         Single step (step into functions, scripts, etc.)
  v, stepOver         Step to next statement (step over functions, scripts, etc.)
  o, stepOut          Step out of the current function, script, etc.
